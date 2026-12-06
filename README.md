@@ -1,4 +1,4 @@
-#Reading and analyzing fasta files using Biopython 
+<h1>Reading and analyzing fasta files using Biopython</h1>
 
 
 reading a FASTA file, transcribing it to mRNA and translating it to protein using Biopython. Built and run in **Google Colab**, using the **cox1 (cytochrome c oxidase subunit I)** gene downloaded from **NCBI**
