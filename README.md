@@ -29,13 +29,14 @@ files.upload()
 
 
 <h2>  Code </h2>
-1. Imports Biopython's SeqIO module. This is the part of Biopython that reads and writes sequence files. 
-2. Reads the FASTA file. The read function loads the file as a single record. It expects exactly one sequence in the file. If the file contains several sequences, the parse function should be used instead, which goes through the records one by one.
-3. Prints basic information. The record's identifier (the accession), its full description (the header line) and its length in nucleotides.
-4. Extracts the DNA sequence from the record.
-5. Transcribes the DNA to mRNA. Every thymine (T) is replaced with uracil (U). The method is called transcribe.
-6. Translates the mRNA to protein. Each group of three bases (codon) is converted into an amino acid.
-7. Prints the DNA, mRNA and protein for comparison.
+<ol type="1">
+<li>Imports Biopython's SeqIO module. This is the part of Biopython that reads and writes sequence files. </li>
+<li>Reads the FASTA file. The read function loads the file as a single record. It expects exactly one sequence in the file. If the file contains several sequences, the parse function should be used instead, which goes through the records one by one.</li>
+<li> Prints basic information. The record's identifier (the accession), its full description (the header line) and its length in nucleotides.</li>
+<li> Extracts the DNA sequence from the record.</li>
+<li> Transcribes the DNA to mRNA. Every thymine (T) is replaced with uracil (U). The method is called transcribe.</li>
+<li> Translates the mRNA to protein. Each group of three bases (codon) is converted into an amino acid.</li>
+<li> Prints the DNA, mRNA and protein for comparison.</li>
 
 
 
