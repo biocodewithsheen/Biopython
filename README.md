@@ -12,7 +12,7 @@ reading a FASTA file, transcribing it to mRNA and translating it to protein usin
 - [Expected output]
 
 
-<h2> Getting the sequence from NCBI</h2>
+<h3> Getting the sequence from NCBI</h3>
 
 1. Go to [ncbi.nlm.nih.gov/nuccore](https://www.ncbi.nlm.nih.gov/nuccore).
 2. Search for the cox1 gene of Homo sapiens 
