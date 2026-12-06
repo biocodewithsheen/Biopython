@@ -1,9 +1,9 @@
-##Reading and analyzing fasta files using Biopython 
+#Reading and analyzing fasta files using Biopython 
 
 
 reading a FASTA file, transcribing it to mRNA and translating it to protein using Biopython. Built and run in **Google Colab**, using the **cox1 (cytochrome c oxidase subunit I)** gene downloaded from **NCBI**
 
-# Contents
+<h2> Contents</h2>
 
 <h3>Steps</h3>
 - [Getting the sequence from NCBI]
@@ -12,7 +12,7 @@ reading a FASTA file, transcribing it to mRNA and translating it to protein usin
 - [Expected output]
 
 
-# Getting the sequence from NCBI
+<h2> Getting the sequence from NCBI</h2>
 
 1. Go to [ncbi.nlm.nih.gov/nuccore](https://www.ncbi.nlm.nih.gov/nuccore).
 2. Search for the cox1 gene of Homo sapiens 
@@ -20,7 +20,7 @@ reading a FASTA file, transcribing it to mRNA and translating it to protein usin
 4. Click **Send to** > **Complete Record** > **File** > Format: **FASTA** > **Create File**.
 5. Save the file as `sequence.fasta`.
 
-# Uploading the file to Google colab by running command
+<h3> Uploading the file to Google colab by running command</h3>
 
 ```python
 from google.colab import files
@@ -28,7 +28,7 @@ files.upload()
 ```
 
 
-# Code
+<h2>  Code </h2>
 1. Imports Biopython's SeqIO module. This is the part of Biopython that reads and writes sequence files. 
 2. Reads the FASTA file. The read function loads the file as a single record. It expects exactly one sequence in the file. If the file contains several sequences, the parse function should be used instead, which goes through the records one by one.
 3. Prints basic information. The record's identifier (the accession), its full description (the header line) and its length in nucleotides.
@@ -40,7 +40,7 @@ files.upload()
 
 
 
-# Expected output
+<h3> Expected output</h3>
 
 - `record.id`: the accession,OM986073.1
 
